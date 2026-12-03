@@ -40,6 +40,7 @@ Currently focused on strengthening my programming fundamentals and developing re
 - LinkedIn: Veedhi (Amol) Vaskar
 - Email: veedhi966@gmail.com
 - Portfolio: NONE
+- youtube: Veedhi Vaskar
 
 ---
 
